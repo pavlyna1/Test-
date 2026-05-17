@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1f1f1f;
+    font-family: 'Cormorant SC', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1350px;
+    aspect-ratio: 16 / 9;
+    border: 2px solid #6b6b6b;
+    display: grid;
+    grid-template-rows: 60px 1fr;
+    position: relative;
+}
+
+.header {
+    margin: 10px 15px 0 15px;
+    border: 1px solid #636363;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #e0d8c3;
+    text-decoration: none;
+    font-size: 20px;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: #f8c952;
+}
+
+.content-area {
+    display: grid;
+    grid-template-columns: 15% 1fr 15%;
+    padding: 15px;
+    gap: 15px;
+    height: 100%;
+    overflow: hidden;
+}
+
+.side-panel {
+    border: 1px solid #636363;
+    background-image: url('images/2.jpg');
+    background-size: auto;
+    background-repeat: repeat;
+}
+
+.center-box {
+    border: 3px double #636363;
+    background-color: #1f1f1f;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 25px;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.center-box h2 {
+    color: #fffcf5;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.kuchatextu {
+    width: 100%;
+    flex-grow: 1;
+    height: 0;
+    overflow-y: auto;    
+    padding-right: 15px; 
+    margin-bottom: 15px;
+}
+
+.kuchatextu p {
+    color: #fffcf5;
+    font-size: 18px;
+    text-align: justify;
+    white-space: pre-line;
+    line-height: 1.6;
+}
+
+.btn {
+    font-family: 'Cormorant SC', serif;
+    font-weight: 700;
+    font-size: 20px; 
+    color: #232323; 
+    background-color: #f8c952; 
+    padding: 12px 30px; 
+    border: none; 
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.btn:hover {
+    background-color: #fffcf5;
+    box-shadow: 0 0 20px rgb(255, 205, 78);
+}
+.kuchatextu::-webkit-scrollbar {
+    width: 6px;
+}
+.kuchatextu::-webkit-scrollbar-track {
+    background: #1f1f1f;
+}
+.kuchatextu::-webkit-scrollbar-thumb {
+    background: #636363;
+    border-radius: 3px;
+}
+.kuchatextu::-webkit-scrollbar-thumb:hover {
+    background: #f8c952;
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Руська Правда</title>
+    <style>
+.box {
+    border: 2px solid #f8c952;
+    outline: 1px solid #f8c952;
+    outline-offset: 5px;
+}
+#answers-list li {
+    font-size: 1.1rem;
+    margin: 0.8rem 0;
+    background: #f8f9fa !important;
+    color: #333333 !important;
+    padding: 1rem;
+    border: 1px solid #e9ecef;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    list-style-type: none !important;
+}
+
+#answers-list li:hover {
+    background: #e9ecef !important;
+}
+
+#answers-list li.selected {
+    background-color: #f8c952 !important;
+    color: #ffffff !important;
+    border-color: #f8c952 !important;
+    font-weight: bold;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #1f1f1f;
+    font-family: 'Cormorant SC', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 100vh;
+}
+.container {
+    width: 100%;
+    max-width: 1350px;
+    aspect-ratio: 16 / 9;
+    border: 2px solid #6b6b6b;
+    display: grid;
+    grid-template-rows: 60px 1fr;
+    position: relative;
+}
+.header {
+    margin: 10px 15px 0 15px;
+    border: 1px solid #636363;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-links {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+.nav-links a {
+    color: #e0d8c3;
+    text-decoration: none;
+    font-size: 20px;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: #f8c952;
+}
+
+.content-area {
+    display: grid;
+    grid-template-columns: 15% 1fr 15%;
+    padding: 15px;
+    gap: 15px;
+    height: 100%;
+    
+}
+
+.side-panel {
+    border: 1px solid #636363;
+    background-image: url('images/2.jpg');
+    background-size: auto; 
+    background-repeat: repeat;
+}
+
+.center-box {
+    border: 3px double #636363;
+    background-color: #1f1f1f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #929292;
+    padding: 20px;
+    gap: 25px;
+    text-align: center;
+}
+
+.center-box p {
+    color: #fffcf5;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+#submit-btn {
+    font-family: 'Cormorant SC', serif;
+    font-size: 24px;                   
+    font-weight: bold;
+    color: #1f1f1f;                    
+    background-color: #f8c952;         
+    
+    
+    padding: 15px 50px;                
+    
+    min-width: 250px;                  
+    border: none;
+    border-radius: 4px;                
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;  
+    margin-top: 20px;                  
+}
+
+#submit-btn:hover {
+    background-color: #e0b33a;         
+    box-shadow: 0 0 15px rgba(248, 201, 82, 0.4); 
+    transform: scale(1.03); 
+}
+
+#submit-btn:active {
+    transform: scale(0.98);
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="additional.html">"Руська Правда": про документ</a></li>
+                    <li><a href="test.html">Тест</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="content-area">
+            <div class="side-panel"></div>
+            <div class="center-box">
+                   <div class="quiz-wrapper">
+        <div class="quiz-container" id="quiz">
+            <div class="quiz-header">
+                <div id="progress" class="progress">Завантаження тесту...</div>
+                <h2 id="question">Очікування завантаження питань...</h2>
+                <ul id="answers-list">
+                    
+                </ul>
+            </div>
+            <button id="submit-btn">Далі</button>
+        </div>
+    </div>
+
+    
+            </div>
+            <div class="side-panel"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
